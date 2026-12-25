@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+backups/
+.Editor/
+settings.ini
+Where My Doshik/
+CnC Europa/
